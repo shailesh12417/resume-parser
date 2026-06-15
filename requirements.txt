@@ -1,0 +1,15 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+python-multipart==0.0.20
+pydantic==2.9.2
+langchain-core==0.3.37
+langchain-groq==0.2.0
+pymupdf==1.25.5
+python-docx==1.1.2
+loguru==0.7.3
+streamlit==1.45.1
+requests==2.32.3
+python-dotenv==1.1.0
+bcrypt==4.1.2
+pyjwt==2.8.0
+
