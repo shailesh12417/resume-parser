@@ -15,7 +15,7 @@ def init_db():
         with sqlite3.connect(DB_PATH) as conn:
             cursor = conn.cursor()
             
-            # Create users table
+           
             cursor.execute('''
                 CREATE TABLE IF NOT EXISTS users (
                     username TEXT PRIMARY KEY,
@@ -23,7 +23,7 @@ def init_db():
                 )
             ''')
             
-            # Create resumes table linked to user
+         
             cursor.execute('''
                 CREATE TABLE IF NOT EXISTS resumes (
                     document_id TEXT PRIMARY KEY,

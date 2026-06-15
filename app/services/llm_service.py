@@ -12,7 +12,6 @@ from langchain_core.messages import SystemMessage, HumanMessage
 from app.models import ResumeData
 from app.utils.logger import logger
 
-# Load environment variables dynamically inside the function to support hot-reloads
 load_dotenv(override=True)
 
 
@@ -22,7 +21,7 @@ class LLMParseError(Exception):
     pass
 
 
-# System prompt that instructs the LLM on exactly what to extract and how to format it
+
 SYSTEM_PROMPT = """You are an expert resume parser. Your task is to extract structured information from resume text.
 
 Read the resume text carefully and extract the following fields into a JSON object:
